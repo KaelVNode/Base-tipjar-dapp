@@ -1,0 +1,23 @@
+# node
+node_modules/
+npm-debug.log*
+yarn.lock
+package-lock.json
+
+# env
+.env
+*.env
+contracts/.env
+dapp/.env
+
+# hardhat artifacts
+contracts/cache/
+contracts/artifacts/
+contracts/typechain/
+contracts/coverage/
+contracts/coverage.json
+
+# vite build
+dapp/dist/
+dapp/.vite/
+dapp/.cache/
